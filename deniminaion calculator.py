@@ -31,4 +31,5 @@ def topwin ():
     top.configure(bg="light")
     top.geometry("600x350+50+50")
     label1= label(top, text="enter total amount",bg='ligt grey')
-    entry=Entry
+    entry=Entry(top)
+    lbl=label(top, )
